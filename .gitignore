@@ -1,0 +1,33 @@
+# 构建产物
+dist/
+.output/
+.vite/
+
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 日志
+logs
+*.log
+
+# 编辑器
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# 本地环境
+.env
+.env.*
+!.env.example
+
+# TypeScript / ESLint
+.eslintcache
+*.tsbuildinfo
+
+# 测试
+coverage/
+.nyc_output/

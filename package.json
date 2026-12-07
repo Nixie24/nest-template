@@ -1,0 +1,36 @@
+{
+    "name": "@nix24/nest-template",
+    "type": "module",
+    "version": "0.0.0",
+    "private": true,
+    "description": "廿肆开发模板：pnpm + TypeScript + ESLint + Node 测试 + commitfmt",
+    "author": "Nix24",
+    "engines": {
+        "node": ">=26"
+    },
+    "scripts": {
+        "build": "tsc --noEmit",
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint .",
+        "test": "node --test",
+        "commit:lint": "commitfmt --lint",
+        "prepare": "git config core.hooksPath .githooks || true"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "^12.10.1",
+            "onFail": "download"
+        }
+    },
+    "devDependencies": {
+        "@antfu/eslint-config": "10.0.0",
+        "@eslint/config-helpers": "0.7.0",
+        "@types/node": "26.4.0",
+        "commitfmt": "1.3.0",
+        "eslint": "10.13.0",
+        "eslint-plugin-format": "2.0.1",
+        "jiti": "2.7.0",
+        "typescript": "6.0.3"
+    }
+}
